@@ -36,7 +36,7 @@ This system helps to reduce manual paperwork, save time, and manage student reco
     sqlite3
     Werkzeug
 
-   Features of Student Result Management System
+   ## Features of Student Result Management System
 
 - Login and Authentication: Provides secure login facilities for students, teachers, and administrators.
 - Student Information Management: Stores and manages student details such as name, roll number, class, department, and enrollment number.
@@ -51,7 +51,7 @@ This system helps to reduce manual paperwork, save time, and manage student reco
 - Data Security: Protects student information and examination results from unauthorized access.
 - Admin Dashboard: Provides administrators with a dashboard to manage students, teachers, subjects, marks, and results.
 
-  User Story Creation-student Result management
+  ## User Story Creation-student Result management
   
  -As an admin, I want to log in to the system so that I can securely access the dashboard.
  -As an admin, I want to add new student details so that student records can be maintained.
