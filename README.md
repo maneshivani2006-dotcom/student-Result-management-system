@@ -54,14 +54,23 @@ This system helps to reduce manual paperwork, save time, and manage student reco
   ## User Story Creation-student Result management
   
  -As an admin, I want to log in to the system so that I can securely access the dashboard.
+ 
  -As an admin, I want to add new student details so that student records can be maintained.
+ 
 -As a student, I want to log in using my credentials.
+
  -As a student, I want to view my personal profile.
+ 
   -As a teacher, I want to log in to the system.
+  
   -As a teacher, I want to view the list of assigned students.
+
   -As a user, I want to log in securely.
+  
  - As a user, I want to log out from the system.
- - As an admin, I want to generate class-wise result reports.  
+   
+ - As an admin, I want to generate class-wise result reports.
+   
  -As an admin, I want to generate subject-wise result reports.
 
 ## acceptance Criteria
