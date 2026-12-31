@@ -66,13 +66,13 @@ This system helps to reduce manual paperwork, save time, and manage student reco
 
 ## acceptance Criteria
 
-US01 – Login and Authentication
+.US01 – Login and Authentication
 
    - Given the user has a valid account.
    -  When the user enters a correct username and password.
    -Then the system should allow the user to log in.
 
-US02 – Student Information Management
+.US02 – Student Information Management
 
    -Given the admin is logged in.
 
@@ -80,7 +80,7 @@ US02 – Student Information Management
 
    - Then the system should save the student information.
 
-US03 – Marks Entry
+.US03 – Marks Entry
 
    - Given the teacher is logged in.
 
@@ -88,7 +88,7 @@ US03 – Marks Entry
 
    - Then the system should save the marks successfully.
 
-US04 – Result Calculation
+.US04 – Result Calculation
 
    - Given student marks are entered.
 
@@ -96,7 +96,7 @@ US04 – Result Calculation
 
    - Then the system should display total marks, percentage, grade and pass/fail status.
 
-US05 – Result Publication
+.US05 – Result Publication
 
    - Given the final results are ready.
 
@@ -104,7 +104,7 @@ US05 – Result Publication
 
    - Then the system should publish the results online.
 
-US06 – Result Checking
+.US06 – Result Checking
 
    - Given the student is logged in.
 
@@ -112,7 +112,7 @@ US06 – Result Checking
 
    - Then the system should display the student's examination result.
 
-US07 – Result Download and Print
+.US07 – Result Download and Print
 
    - Given the student's result is published.
 
@@ -120,7 +120,7 @@ US07 – Result Download and Print
 
   -  Then the system should download the marksheet.
 
-US08 – Search and Filter
+.US08 – Search and Filter
 
    - Given the admin is logged in.
 
@@ -128,7 +128,7 @@ US08 – Search and Filter
 
    - Then the system should display the matching student record.
 
-US09 – Result Correction
+.US09 – Result Correction
 
    - Given authorized staff is logged in.
 
